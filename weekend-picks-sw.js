@@ -1,4 +1,4 @@
-const CACHE_NAME = "weekend-picks-v2-20261206";
+const CACHE_NAME = "weekend-picks-v3-history-20261212";
 const APP_SHELL = ["./", "./weekend-picks.html", "./weekend-picks.webmanifest", "./icons/weekend-picks.svg"];
 
 self.addEventListener("install", event => {

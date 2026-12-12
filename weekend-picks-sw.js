@@ -1,4 +1,5 @@
 const CACHE_NAME = "weekend-picks-v5-filter-20261212";
+// Cache version bumped with the category filter fix.
 const APP_SHELL = ["./", "./weekend-picks.html", "./weekend-picks.webmanifest", "./icons/weekend-picks.svg"];
 
 self.addEventListener("install", event => {
@@ -15,4 +16,3 @@ self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
   event.respondWith(caches.match(event.request).then(hit => hit || fetch(event.request)));
 });
-
